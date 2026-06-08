@@ -1,0 +1,18 @@
+[
+  {
+    "id": "prompt-0001",
+    "prompt": "Summarize batch throughput test item 1 in one sentence.",
+    "metadata": {
+      "index": 1,
+      "suite": "throughput"
+    }
+  },
+  {
+    "id": "prompt-0002",
+    "prompt": "Summarize batch throughput test item 2 in one sentence.",
+    "metadata": {
+      "index": 2,
+      "suite": "throughput"
+    }
+  }
+]

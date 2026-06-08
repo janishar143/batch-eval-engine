@@ -1,0 +1,28 @@
+{
+  "outputDir": "reports",
+  "chunkSize": 50,
+  "workerPoolSize": 16,
+  "maxInFlightRequests": 32,
+  "requestsPerSecond": 20.0,
+  "burstCapacity": 40,
+  "maxRetries": 5,
+  "initialBackoffMs": 500,
+  "maxBackoffMs": 60000,
+  "requestTimeoutSeconds": 120,
+  "endpoint": {
+    "url": "https://api.groq.com/openai/v1/chat/completions",
+    "apiKeyEnv": "INFERENCE_API_KEY",
+    "model": "meta-llama-3-8b-instruct",
+    "maxTokens": 256,
+    "temperature": 0.0
+  },
+  "server": {
+    "port": 8080
+  },
+  "scaling": {
+    "maxPromptsPerJob": 5000000,
+    "inMemoryPromptCap": 10000,
+    "executionWaveSize": 500,
+    "retainRawResponses": false
+  }
+}
